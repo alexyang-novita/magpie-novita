@@ -1,4 +1,5 @@
 import test from 'node:test'
+import { readFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
 import plugin from './index.mjs'
 const hooks = await plugin()
@@ -175,7 +176,10 @@ test('Magpie discovery metadata and both OpenCode entry points', async () => {
   assert.ok(pkg.keywords.includes('magpie-plugin') && pkg.keywords.includes('opencode-plugin'))
   assert.equal(pkg.magpie.name, 'Novita AI')
   assert.ok(pkg.magpie.icon.startsWith('data:image/svg+xml;base64,'))
-  assert.match(Buffer.from(pkg.magpie.icon.split(',')[1], 'base64').toString(), /<svg .*viewBox="0 0 24 15"/)
+  const svg = readFileSync(new URL('./icon.svg', import.meta.url), 'utf8')
+  assert.equal(Buffer.from(pkg.magpie.icon.split(',')[1], 'base64').toString(), svg)
+  assert.match(svg, /viewBox="0 0 32 32"/)
+  assert.ok(new Set(svg.match(/#[0-9a-f]{6}/gi)).size > 1, 'Keep the mark in color in Magpie')
   assert.equal(hooks.auth.keysUrl, 'https://novita.ai/settings/key-management')
   for (const lang of ['en', 'zh']) assert.ok(Buffer.byteLength(pkg.magpie.summary[lang]) <= 300)
   assert.equal((await import('magpie-novita/server')).default, plugin)
