@@ -15,7 +15,7 @@ magpie sync
 ```
 
 1. Enter the key at the prompt only. In the app, open Novita AI and click **Get key** to create one.
-2. With Magpie running, use `magpie models claude` or `magpie models codex` to see models. Select a Novita AI model for the agent you want to use. Restart that agent to reload its model list.
+2. If you signed in from the terminal while Magpie was open, click **Refresh model list** in the app before your first request. Then use `magpie models claude` or `magpie models codex` to see models. Select a Novita AI model for the agent you want to use. Restart that agent to reload its model list.
 
 On macOS, if the command is missing, use `/Applications/magpie.app/Contents/MacOS/magpie` in its place. To install from a local checkout, run `magpie plugin add "$PWD"` in the package directory and keep it in place. After npm publication, `magpie plugin add npm:magpie-novita` will also be available.
 

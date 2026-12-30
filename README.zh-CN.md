@@ -15,7 +15,7 @@ magpie sync
 ```
 
 1. 等终端提示出现后再输入 Key。也可以在 Magpie 里打开 Novita AI，点击「获取密钥」，将 Key 粘贴到登录框。
-2. 保持 Magpie 运行，用 `magpie models claude` 或 `magpie models codex` 查看可选模型。为目标 Agent 选择 Novita 模型，重启该 Agent 让模型列表生效。
+2. 如果在 Magpie 运行时用终端登录，请先点击窗口右上角「刷新模型列表」，等刷新完成后再发起首次调用。用 `magpie models claude` 或 `magpie models codex` 查看可选模型。为目标 Agent 选择 Novita 模型，重启该 Agent 让模型列表生效。
 
 如果 macOS 提示找不到 `magpie`，可用 `/Applications/magpie.app/Contents/MacOS/magpie` 替代命令名。本地安装时，在插件目录执行 `magpie plugin add "$PWD"`，安装后请保留该目录。npm 发布后也可使用 `magpie plugin add npm:magpie-novita`。
 

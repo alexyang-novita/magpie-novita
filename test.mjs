@@ -174,7 +174,8 @@ test('Magpie discovery metadata and both OpenCode entry points', async () => {
   const pkg = (await import('./package.json', { with: { type: 'json' } })).default
   assert.ok(pkg.keywords.includes('magpie-plugin') && pkg.keywords.includes('opencode-plugin'))
   assert.equal(pkg.magpie.name, 'Novita AI')
-  assert.equal(pkg.magpie.icon, 'https://novita.ai/logo/logo_small.svg')
+  assert.ok(pkg.magpie.icon.startsWith('data:image/svg+xml;base64,'))
+  assert.match(Buffer.from(pkg.magpie.icon.split(',')[1], 'base64').toString(), /<svg .*viewBox="0 0 24 15"/)
   assert.equal(hooks.auth.keysUrl, 'https://novita.ai/settings/key-management')
   for (const lang of ['en', 'zh']) assert.ok(Buffer.byteLength(pkg.magpie.summary[lang]) <= 300)
   assert.equal((await import('magpie-novita/server')).default, plugin)

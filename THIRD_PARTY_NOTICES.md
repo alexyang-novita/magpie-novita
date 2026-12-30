@@ -1,3 +1,7 @@
+## Novita AI
+
+The plugin icon embeds the [Novita AI logo](https://novita.ai/logo/logo_small.svg) from the Novita AI website.
+
 ## OpenCode 2 adapter
 
 opencode2.mjs is adapted from [magpie-community/plugins](https://github.com/magpie-community/plugins/blob/5ecd006/scripts/opencode2.mjs). The v1 import points to index.mjs.
