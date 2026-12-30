@@ -1,6 +1,6 @@
 {
   "name": "magpie-novita",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Novita AI provider for Magpie and OpenCode with API key sign-in, live model discovery, streaming, tools, reasoning and balance.",
   "repository": {
     "type": "git",
@@ -32,7 +32,7 @@
   ],
   "magpie": {
     "name": "Novita AI",
-    "icon": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTg5IiBoZWlnaHQ9IjExNyIgdmlld0JveD0iMCAwIDE4OSAxMTciIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxnIGNsaXAtcGF0aD0idXJsKCNjbGlwMF8xXzE1KSI+CjxwYXRoIGQ9Ik03Mi4zMTAzIDBWNDQuMzc5NUwwLjUgMTE2LjE5SDcyLjMxMDNWNzEuODA4TDExNi42OTQgMTE2LjE5SDE4OC41TDcyLjMxMDMgMFoiIGZpbGw9ImJsYWNrIi8+CjwvZz4KPGRlZnM+CjxjbGlwUGF0aCBpZD0iY2xpcDBfMV8xNSI+CjxyZWN0IHdpZHRoPSIxODgiIGhlaWdodD0iMTE2LjE5IiBmaWxsPSJ3aGl0ZSIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMC41KSIvPgo8L2NsaXBQYXRoPgo8L2RlZnM+Cjwvc3ZnPgo=",
+    "icon": "data:image/svg+xml;base64,PHN2ZyBoZWlnaHQ9IjFlbSIgc3R5bGU9ImZsZXg6bm9uZTtsaW5lLWhlaWdodDoxIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHdpZHRoPSIxZW0iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPk5vdml0YSBBSTwvdGl0bGU+PHBhdGggY2xpcC1ydWxlPSJldmVub2RkIiBkPSJNOS4xNjcgNC4xN3Y1LjY2NUwwIDE5LjAwM2g5LjE2N3YtNS42NjZsNS42NjYgNS42NjZIMjRMOS4xNjcgNC4xN3oiIGZpbGw9IiMyM0Q1N0MiIGZpbGwtcnVsZT0iZXZlbm9kZCI+PC9wYXRoPjwvc3ZnPg==",
     "summary": {
       "en": "Use a Novita AI API key in Claude Code and Codex. Discover models, compare token prices and check your balance in Magpie.",
       "zh": "只需 Novita AI API Key 即可在 Claude Code 和 Codex 中调用模型，在 Magpie 中查看最新模型、价格和可用余额。"

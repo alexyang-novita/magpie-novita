@@ -1,6 +1,6 @@
 ## Novita AI
 
-The plugin uses the original standalone [Novita AI](https://novita.ai/) logo. The mark belongs to Novita AI.
+The standalone green [Novita AI](https://novita.ai/) logo matches the [Novita color icon bundled with Magpie](https://github.com/yetone/magpie/blob/v0.1.8055/internal/gui/assets/icons/novita-color.svg). The mark belongs to Novita AI.
 
 ## OpenCode 2 adapter
 
