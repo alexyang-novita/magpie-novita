@@ -1,6 +1,6 @@
 ## Novita AI
 
-The plugin icon pairs the [Novita AI logo](https://novita.ai/logo/logo_small.svg) with a green tile and a mint corner accent.
+The plugin uses the original standalone [Novita AI](https://novita.ai/) logo. The mark belongs to Novita AI.
 
 ## OpenCode 2 adapter
 
