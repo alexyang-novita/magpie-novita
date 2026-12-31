@@ -2,14 +2,18 @@
 
 [English](README.md) · [获取 Novita API Key](https://novita.ai/settings/key-management) · [Magpie 插件文档](https://usemagpie.ai/docs/zh/plugins)
 
-在 Magpie 中填写一次 API Key，即可在 Claude Code、Codex 等 Agent 中使用 Novita 模型。插件自动设置 `https://api.novita.ai/openai/v1`，从 Novita 获取模型和价格，无需编译或额外安装依赖。
+**一个 API Key，让 Claude Code、Codex、OpenCode 等编程工具接入前沿开源模型。**
+
+[Novita AI](https://novita.ai/) 是面向开发者和智能体的 AI 原生云平台。在 Magpie 中接入 Novita AI 后，你可以切换 DeepSeek、Kimi、GLM、Qwen 等模型，比较 Token 价格并查看可用余额。
+
+插件自动设置 `https://api.novita.ai/openai/v1`，从 Novita 获取模型和价格，无需编译或额外安装依赖。
 
 ## 安装与登录
 
-在 Magpie「插件 → 发现 → 非官方插件 · GitHub」搜索 **Novita AI**，确认发布者是 **alexyang-novita** 后点击安装。也可以[打开插件详情](https://usemagpie.ai/p/github/alexyang-novita/magpie-novita)，或在终端执行以下命令。
+在 Magpie「插件 → 发现 → 非官方插件 · GitHub」搜索 **Novita AI**，确认发布者是 **novitalabs** 后点击安装。也可以[打开插件详情](https://usemagpie.ai/p/github/novitalabs/magpie-novita)，或在终端执行以下命令。
 
 ```sh
-magpie plugin add github:alexyang-novita/magpie-novita
+magpie plugin add github:novitalabs/magpie-novita
 magpie plugin login novita
 magpie sync
 ```
